@@ -17,14 +17,14 @@ bool  EvenOdd(int iNo)
 int main()
 {
     int iValue = 0;
-    int iRet = 0;
+    bool bRet = false;
 
     printf("Enter the number : ");
     scanf("%d",&iValue);
 
-    iRet = EvenOdd(iValue);
+    bRet = EvenOdd(iValue);
 
-    if(iRet == true)
+    if(bRet == true)
     {
         printf("Number is Even");
     }
